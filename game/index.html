@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b101c; color: #d7e0ee;
+    font-family: ui-monospace, Menlo, Consolas, monospace; }
+  #wrap { display: flex; gap: 18px; padding: 16px 20px; box-sizing: border-box; height: 100%; }
+  #map { font-size: 21px; line-height: 1.08; letter-spacing: 2px; margin: 0;
+    background: #0e1626; border: 1px solid #2c3c5c; border-radius: 10px; padding: 12px 14px; }
+  #panel { flex: 1; min-width: 330px; font-size: 14.5px; line-height: 1.45; overflow: hidden; }
+  #panel h1 { font-size: 25px; margin: 2px 0 0; color: #ffd75e; letter-spacing: 1px; }
+  .sub { color: #8fa6c8; margin-bottom: 8px; }
+  .mini { font-size: 15px; line-height: 1.25; color: #9fb4d8; margin: 4px 0; }
+  .hp { color: #7dff9a; }
+  .keys { color: #8fa6c8; }
+  .warn { color: #ffb35e; }
+  .log { background: #101a2e; border-left: 3px solid #ffd75e; padding: 8px 10px; min-height: 64px; }
+  .credit { color: #7186a8; font-size: 12.5px; }
+  #overlay { position: fixed; inset: 0; display: none; align-items: center; justify-content: center;
+    background: rgba(4, 8, 16, 0.72); }
+  .card { background: #101a2e; border: 2px solid #ffd75e; border-radius: 14px; padding: 26px 34px;
+    max-width: 620px; text-align: center; font-size: 16px; line-height: 1.55; }
+  .card h2 { color: #ffd75e; margin-top: 0; letter-spacing: 2px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <pre id="map" aria-label="ASCII map of the nine-region mountain pass"></pre>
+  <div id="panel"></div>
+</div>
+<div id="overlay"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
